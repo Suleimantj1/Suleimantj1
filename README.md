@@ -27,4 +27,4 @@ I use this space to document my projects, experiments, and progress in cloud eng
 
 ## Let's Connect
 
-- [LinkedIn](http://www.linkedin.com/in/tijjani-suleiman-16b9ba248)
+- [LinkedIn](https://www.linkedin.com/in/tijjani-suleiman-16b9ba248)
